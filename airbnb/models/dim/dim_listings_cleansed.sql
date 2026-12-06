@@ -25,6 +25,7 @@ SELECT
     10,
     2
   ) AS price,
+  price_str as price_string,
   created_at,
   updated_at
 FROM
